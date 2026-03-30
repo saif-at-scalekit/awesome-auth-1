@@ -26,6 +26,7 @@ A curated list of awesome AuthN+Z libraries, services and resources.
 * [Cloud-IAM](https://www.cloud-iam.com) - Keycloak IAM as a Service
 * [LoginRadius](https://www.loginradius.com/) - Identity and Access Management as a service
 * [FusionAuth](https://fusionauth.io/) - Identity and Access Management, either a service or self-hosted
+* [Scalekit](https://scalekit.com/) - Enterprise SSO & identity management as a service supporting OIDC, SAML, SCIM, and OAuth token vault for AI agents
 * [PAC4J](http://www.pac4j.org/) - The security library for Java
 * [buzzfeed/sso](https://github.com/buzzfeed/sso) - A single sign-on solution for securing internal services (Go based)
 * [cidaas](https://www.cidaas.com) - Cloud Identity & Access Management (Identity and Access Management as a service)
